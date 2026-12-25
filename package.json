@@ -1,0 +1,20 @@
+{
+  "name": "@themoonlightlabs/x402-gate",
+  "version": "0.1.0",
+  "description": "Zero-dependency x402 v1/v2 HTTP-402 micropayment & owner-ready Stripe billing gateway for Cloudflare Workers and Node.js 22.",
+  "type": "module",
+  "main": "./src/gateway.js",
+  "exports": {
+    ".": "./src/gateway.js",
+    "./x402": "./src/x402.js",
+    "./stripe": "./src/stripe.js",
+    "./receipts": "./src/receipts.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT"
+}
